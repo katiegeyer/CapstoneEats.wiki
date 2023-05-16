@@ -19,7 +19,7 @@ I would like the website to log me in upon successful completion of the subscrib
 Upon entering invalid data, errors must be visible and valid form data should stay while invalid form data should be cleared
 
 
-#**-Log out**
+**-Log out**
 Can log out from any page on the site
 If not on splash page, redirects to 'login/signup modal', removing functionality from page behind the modal
 
