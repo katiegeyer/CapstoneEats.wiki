@@ -1,51 +1,67 @@
-Welcome to the CapstoneEats wiki!
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/985655f0-5568-4b18-892a-9b34208462d0)
+# Logged out Splash Page
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/9ac36187-0233-49f8-bf40-babfae21e0fa)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/2555b265-2475-4a00-b8da-6d771592b6ad)
+# Logged in Splash Page
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/54e15807-3b9d-438a-b00c-b40693eeb8f9)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/c07460e0-bde3-41f3-85dd-301e0800956a)
+# Login/Signup Modal
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/039f556b-e57f-4a35-bdd8-98b8f1fcfcac)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/cb23578d-661e-411f-9991-fab59b57f0b4)
+# Login
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/d7feb2f5-6406-498e-8ace-def4a7009254)
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/8b9ca894-bc12-45c7-80ce-be06d0703279)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/333960b1-038d-4fe2-a37e-f05385944c8a)
+# Signup
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/6ffd39c3-9af7-4cc0-8f3f-cc7d98e5e85c)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/5363c739-86c9-4431-9fd6-5ff4c8790e08)
+# Signup Notification
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/39f41ca9-2b85-47eb-a7a1-b4f1f72b8bbc)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/d8548f4d-f3b0-404b-85b9-4a81c07a23b5)
+# Non-subscriber Block
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/557e54ff-4d63-4a9f-9f8d-fe359c89d211)
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/8806ac4f-1707-4663-af87-9b46ba7cbf33)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/2014a4b6-d385-4b63-9186-68a3f1632377)
+# Subscribe Page
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/25da48fc-8452-4419-a2e0-3868064ea991)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/9788d806-b836-4ec5-a447-ffcbb9e4f6be)
+# Logged out redirect modal
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/bd3e5209-5b44-4989-98f0-e503733ef2c8)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/a2d7c0cd-cff6-490a-9703-40cd843600ff)
+# Logged in pop-out bar
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/4709d250-5c54-43ec-b864-9665ace38ced)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/c1cbd701-4e88-41c5-b870-c38b52b30d30)
+# Account Settings
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/1243ecab-1eaf-4467-a31a-b306ec09024d)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/404efe85-97f6-4cef-ab7a-d3196c57a6f0)
+# Recipe Page
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/e6df7993-c4d8-4331-9c52-af88f7f4ff1b)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/8cd14a05-8068-431d-8882-9e5a7b90b99e)
+# Recipe Page instructions/ingredients
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/bef83c52-bbde-4d60-ad92-22b33ea02882)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/3e743852-d4a9-4d3c-9395-f4a124d4f025)
+# Recipe Comments/Ratings
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/e731a7d3-3ab8-4d95-9d61-bc7a89d3a6b8)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/c007efc7-9809-44e1-a484-a123d04d569c)
+# Recipe Browsing
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/d27be424-21cb-4595-b2b0-98c49e26f630)
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/c1afeaee-f61b-4eed-884a-a7b160eec06a)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/bd1d8bf2-d0a6-44e9-81e0-2af1cd3c1f27)
+# Recipe Box
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/11db35b4-0844-412d-8a2a-aa0f3592f13e)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/45475cce-5192-404e-aff2-e4e3471d6b4d)
+# Recipe Box weekly plan
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/528a76bd-61d0-46ce-8049-e8fdc3ffee71)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/b03a4a79-57cd-4d74-a569-40f518183396)
+# Recipe Box saved recipes
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/3ec438c7-138a-4843-9502-66c9927078aa)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/444df48b-91e0-4b4a-84e4-6c35d5501b89)
+# Recipe Box cooking guides
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/51524d2e-1276-4eb8-a410-afb0ea73532f)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/6d09099f-3100-4c70-81b7-b9815b4263f9)
+# Grocery List 
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/b384e9a4-1143-46de-a926-771ed3b0bbcd)
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/6012046e-be13-4f11-a18f-8c28474c4a92)
 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/6b5f4d75-5252-490e-b2e4-21e014a22934)
-
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/6c5aadc1-8485-488b-a8df-75192e2c17df)
-
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/5d782a8e-2fc7-42bd-a299-b869f435cfeb)
-
- 
 
 
