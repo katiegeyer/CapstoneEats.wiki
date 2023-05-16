@@ -1,0 +1,1 @@
+![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/aa195ba0-cf1e-4558-b7b8-f9bd0c5d9bf6)
