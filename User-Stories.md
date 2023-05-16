@@ -11,7 +11,7 @@ Upon entering invalid data, credentials should be cleared and inform what creden
 **-Demo**
 Can visit the site as a demo user from both the sign up and login pages.
 
-**Subscribe**
+**-Subscribe**
 When not subscribed, I am unable to access recipes
 I am able to subscribe by logging in with my email, password or by signing up with my email, password
 I am able to enter *fake* card information, review my subscription, and successfully subscribe
