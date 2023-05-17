@@ -1,1 +1,1 @@
-<img width="990" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/4ee05ad1-4df9-4bf2-8630-663e619ba99b">
+<img width="845" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/3228d4ba-c4f6-402a-be32-a96dbbf1442f">
