@@ -1,6 +1,6 @@
 
 # Logged out Splash Page
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/9ac36187-0233-49f8-bf40-babfae21e0fa)
+<img width="710" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/7024e619-65ef-467f-b60f-363993ac3af6">
 
 # Logged in Splash Page
 ![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/54e15807-3b9d-438a-b00c-b40693eeb8f9)
