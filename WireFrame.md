@@ -3,65 +3,64 @@
 <img width="710" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/7024e619-65ef-467f-b60f-363993ac3af6">
 
 # Logged in Splash Page
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/54e15807-3b9d-438a-b00c-b40693eeb8f9)
+<img width="720" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/9d380ef6-b4af-4bdb-ada9-06947454c158">
 
 # Login/Signup Modal
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/039f556b-e57f-4a35-bdd8-98b8f1fcfcac)
+<img width="717" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/c4767849-91bc-434e-a6c1-ee1f4799c59a">
 
 # Login
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/d7feb2f5-6406-498e-8ace-def4a7009254)
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/8b9ca894-bc12-45c7-80ce-be06d0703279)
+<img width="721" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/de7f66a1-7597-440a-a007-104645f355e5">
+<img width="717" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/c9d7c31e-ee43-4c4a-b94e-38595ab32915">
 
 # Signup
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/6ffd39c3-9af7-4cc0-8f3f-cc7d98e5e85c)
+<img width="717" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/cfdb614c-31d6-41d7-899c-af9502f60dd7">
 
 # Signup Notification
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/39f41ca9-2b85-47eb-a7a1-b4f1f72b8bbc)
+<img width="717" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/b6c5fcf5-6ca7-4165-8192-d7b6d72e6be6">
 
 # Non-subscriber Block
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/557e54ff-4d63-4a9f-9f8d-fe359c89d211)
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/8806ac4f-1707-4663-af87-9b46ba7cbf33)
+<img width="711" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/b8bd04d8-7b02-4b45-b4c9-18434c56a3cb">
+<img width="713" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/2fde9745-2e19-43a4-bd06-a783c85e8e41">
 
 # Subscribe Page
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/25da48fc-8452-4419-a2e0-3868064ea991)
+<img width="713" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/91efe25f-0416-4819-85d2-5b7e819a47f6">
 
 # Logged out redirect modal
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/bd3e5209-5b44-4989-98f0-e503733ef2c8)
+<img width="723" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/e5495eca-78a0-4457-8691-5e97610fb3dc">
 
 # Logged in pop-out bar
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/4709d250-5c54-43ec-b864-9665ace38ced)
+<img width="720" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/cf4f501a-1829-4555-861e-e40710c6b8d9">
 
 # Account Settings
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/1243ecab-1eaf-4467-a31a-b306ec09024d)
+<img width="713" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/d26e5e13-dfb2-4a7c-a357-149bf939f014">
 
 # Recipe Page
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/e6df7993-c4d8-4331-9c52-af88f7f4ff1b)
+<img width="716" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/c19c599a-06e8-4eff-9a29-d94f248edd3c">
 
 # Recipe Page instructions/ingredients
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/bef83c52-bbde-4d60-ad92-22b33ea02882)
+<img width="717" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/cc5af99b-4696-4ccd-a658-ef3e20620bb3">
 
 # Recipe Comments/Ratings
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/e731a7d3-3ab8-4d95-9d61-bc7a89d3a6b8)
+<img width="722" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/5df309f0-1d60-415c-9d53-c2d7498716a5">
 
 # Recipe Browsing
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/d27be424-21cb-4595-b2b0-98c49e26f630)
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/c1afeaee-f61b-4eed-884a-a7b160eec06a)
+<img width="715" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/9e1890f7-9fa7-456d-bbbb-4796b75c7f63">
+<img width="675" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/d0b7af09-c707-4f32-bb6e-87adb61355da">
 
 # Recipe Box
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/11db35b4-0844-412d-8a2a-aa0f3592f13e)
+<img width="717" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/5fdd853e-35ed-4634-873e-cd78127f160c">
 
 # Recipe Box weekly plan
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/528a76bd-61d0-46ce-8049-e8fdc3ffee71)
+<img width="719" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/b1799058-107b-4a8c-9560-b28841139147">
 
 # Recipe Box saved recipes
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/3ec438c7-138a-4843-9502-66c9927078aa)
+<img width="722" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/8e5dd57f-c114-4de0-b2b8-5f832e9afb34">
 
 # Recipe Box cooking guides
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/51524d2e-1276-4eb8-a410-afb0ea73532f)
+<img width="719" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/51ace738-1191-4dff-9b39-14571c8a17ee">
 
 # Grocery List 
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/b384e9a4-1143-46de-a926-771ed3b0bbcd)
-![image](https://github.com/katiegeyer/CapstoneEats/assets/118399974/6012046e-be13-4f11-a18f-8c28474c4a92)
-
+<img width="726" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/9fd0bbc1-32fb-48a3-915e-5073903f2f2b">
+<img width="718" alt="image" src="https://github.com/katiegeyer/CapstoneEats/assets/118399974/63959ea9-2b61-4759-b1d3-d3af7d870bd3">
 
 
